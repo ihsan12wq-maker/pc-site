@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Teknik Destek ve Bakım Hizmetleri</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #334155;
+      --accent: #22c55e;
+      --accent-dark: #052e16;
+      --accent-2: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      margin-top: 28px;
+      background: linear-gradient(145deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-2);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.2;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 16px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    section {
+      margin-top: 44px;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">PC Teknik Destek</div>
+      <nav class="nav">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#surec">Çalışma Süreci</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <span class="badge">Hızlı Teslim • Net Bilgilendirme</span>
+      <h1>Yavaşlayan Bilgisayarlar İçin Pratik Bakım ve Teknik Destek</h1>
+      <p>
+        Sistem yavaşlaması, temiz kurulum, ısınma kontrolü ve günlük kullanım sorunlarında
+        kapsamı net, anlaşılır ve hızlı PC desteği.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://wa.me/905000000000" target="_blank" rel="noopener noreferrer">WhatsApp İletişim</a>
+        <a class="btn-secondary" href="#iletisim">Talep Mesajı Hazırla</a>
+      </div>
+    </div>
+
+    <section id="hizmetler">
+      <h2>Hizmet Kapsamı</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Sistem Hızlandırma ve Temizlik</h3>
+          <p>Gereksiz başlangıç uygulamalarının düzenlenmesi, geçici dosya temizliği, sürücü kontrolü ve performans ayarları.</p>
+        </div>
+        <div class="card">
+          <h3>Temiz Kurulum ve Yedekleme</h3>
+          <p>Veri yedekleme planlaması, sıfırdan işletim sistemi kurulumu ve temel günlük yazılımların hazır hale getirilmesi.</p>
+        </div>
+        <div class="card">
+          <h3>Isınma ve Donanım Kontrolü</h3>
+          <p>Fan temizliği, termal kontrol, depolama/bellek sağlık testi ve yükseltme seçeneklerinin değerlendirilmesi.</p>
+        </div>
+        <div class="card">
+          <h3>Uzaktan ve Yerinde Destek</h3>
+          <p>Yazılım ve ayar sorunlarında hızlı uzaktan bağlantı; donanım ve fiziksel işlemlerde planlı destek.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="surec">
+      <h2>Nasıl İlerliyoruz?</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="step-num">ADIM 01</span>
+          <h3>Sorunu Dinleme</h3>
+          <p>Bilgisayarınızda ne zaman, hangi durumda yavaşlama veya hata yaşandığını kısaca netleştiriyoruz.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">ADIM 02</span>
+          <h3>Kapsam ve Onay</h3>
+          <p>Yapılacak işlemleri ve tahmini süreyi baştan konuşup onayınız olmadan ekstra işlem yapmıyoruz.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">ADIM 03</span>
+          <h3>Kontrol ve Teslim</h3>
+          <p>İşlem sonrası temel kontrolleri birlikte yapıp sistemi kullanıma hazır şekilde teslim ediyoruz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <h2>Hızlı Talep Oluştur</h2>
+      <div class="form-box">
+        <form onsubmit="sendToWhatsApp(event)">
+          <div class="form-grid">
+            <div>
+              <label for="name">Adınız</label>
+              <input id="name" type="text" placeholder="Örn. Ahmet" required />
+            </div>
+            <div>
+              <label for="service">İhtiyaç Türü</label>
+              <select id="service">
+                <option value="Sistem Hızlandırma">Sistem Hızlandırma</option>
+                <option value="Temiz Kurulum / Bakım">Temiz Kurulum / Bakım</option>
+                <option value="Isınma / Donanım Kontrolü">Isınma / Donanım Kontrolü</option>
+                <option value="Diğer Teknik Destek">Diğer Teknik Destek</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top: 14px;">
+            <label for="note">Kısa Açıklama</label>
+            <textarea id="note" placeholder="Bilgisayar modelini ve yaşadığınız sorunu kısaca yazın..."></textarea>
+          </div>
+          <div class="cta-row">
+            <button class="btn-primary" type="submit" style="border: none; cursor: pointer;">
+              Mesajı WhatsApp'ta Aç
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <span>PC Teknik Destek • Bağımsız Bilgisayar Bakım ve Destek</span>
+      <span>WhatsApp: +90 500 000 00 00</span>
+    </footer>
+  </div>
+
+  <script>
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const phone = "905000000000"; // Kendi numaranı yaz
+      const name = document.getElementById("name").value.trim();
+      const service = document.getElementById("service").value;
+      const note = document.getElementById("note").value.trim();
+
+      const text = `Merhaba, ben ${name}. Konu: ${service}. Detay: ${note || "Belirtilmedi"}`;
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
